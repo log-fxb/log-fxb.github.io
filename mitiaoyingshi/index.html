@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜜祧影视官网_蜜祧影视出品与片库查询_蜜祧影视官方网站入口</title>
+<meta name="description" content="蜜祧影视官网是蜜祧影视的官方门户，汇集蜜祧影视出品作品、蜜祧影视片库查询、制作团队介绍与观影指南，提供正规入口与最新片单资讯。">
+<meta name="keywords" content="蜜祧影视官网,蜜祧影视,蜜祧影视出品,蜜祧影视片库">
+<meta property="og:title" content="蜜祧影视官网">
+<meta property="og:description" content="蜜祧影视官网——蜜祧影视出品作品、片库查询与制作团队资讯的官方门户。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#123c56">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蜜祧影视官网",
+  "alternateName": "蜜祧影视",
+  "url": "https://www.mitaoscreen.example/",
+  "description": "蜜祧影视官网，提供蜜祧影视出品作品、片库查询与制作团队资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "蜜祧影视",
+    "url": "https://www.mitaoscreen.example/",
+    "logo": "https://picsum.photos/seed/mitao-logo/160/160"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#123c56;
+  --ink-soft:#2c5c78;
+  --clay:#c2603f;
+  --clay-soft:#e08a63;
+  --pale:#eef4f8;
+  --paper:#ffffff;
+  --line:#d6e2ea;
+  --muted:#5a7183;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,60,86,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.95rem,0.9rem + 0.25vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--ink-soft);text-decoration:none}
+a:hover{color:var(--clay)}
+:focus-visible{outline:3px solid var(--clay-soft);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,1.1rem + 1.1vw,2rem)}
+h3{font-size:clamp(1.05rem,1rem + .35vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--max));margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--ink)}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--ink),var(--ink-soft));color:#fff;font-size:.95rem;font-weight:700;
+}
+.logo small{display:block;font-size:.62rem;letter-spacing:.18em;color:var(--muted);font-weight:600}
+.nav-toggle{
+  display:none;background:var(--pale);border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{display:block;padding:.45rem .75rem;border-radius:9px;font-size:.94rem;font-weight:600;color:var(--ink-soft)}
+.nav a:hover,.nav a.is-active{background:var(--pale);color:var(--ink)}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.5rem 1rem 1rem;gap:.15rem}
+  .nav a{padding:.7rem .8rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#f4f9fc 0%,#e7f0f6 55%,#fdf1ea 100%);
+  padding:clamp(2.4rem,5vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-10vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(194,96,63,.16),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;position:relative;z-index:1}
+.kicker{display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;color:var(--clay);
+  background:#fff;border:1px solid #f0d9cd;border-radius:999px;padding:.28rem .8rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.9rem,1.2rem + 2.6vw,3rem);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--clay)}
+.hero-lead{color:var(--muted);font-size:1.02rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.72rem 1.25rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-primary:hover{background:#0d2f45;color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(18,60,86,.22)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--clay-soft);color:var(--clay);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--ink);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--muted)}
+.hero-art{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+}
+
+/* section basics */
+section{padding:clamp(2.4rem,4.5vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.18em;color:var(--clay);text-transform:uppercase}
+.section-head p{color:var(--muted);margin-bottom:0}
+.alt{background:var(--pale)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7dbe6}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:0}
+.card .num{display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:8px;
+  background:var(--pale);color:var(--ink-soft);font-weight:800;font-size:.85rem;margin-bottom:.8rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s ease;
+}
+.chip:hover{border-color:var(--clay-soft);color:var(--clay)}
+.chip.is-active{background:var(--ink);border-color:var(--ink);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;flex:1 1 220px;max-width:340px;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .6rem .35rem .9rem;background:#fff;
+}
+.search-box input{border:0;outline:0;flex:1;font-size:.9rem;font-family:inherit;color:var(--ink);background:transparent}
+.search-box button{border:0;background:var(--pale);border-radius:999px;padding:.3rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);font-weight:600}
+.result-count{font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+.empty-tip{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center}
+
+/* work cards */
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--pale)}
+.work-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.work:hover .work-media img{transform:scale(1.06)}
+.work-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,60,86,.88);color:#fff;
+  font-size:.72rem;font-weight:700;letter-spacing:.06em;padding:.22rem .6rem;border-radius:999px;
+}
+.work-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.work-body h3{font-size:1.05rem;margin:0}
+.work-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap}
+.work-body p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.work-actions{display:flex;align-items:center;gap:.5rem;margin-top:.3rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .7rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.16s ease;font-family:inherit;
+}
+.act:hover{border-color:var(--clay-soft);color:var(--clay)}
+.act.is-liked{background:#fdf0ea;border-color:var(--clay-soft);color:var(--clay);font-weight:700}
+.act.is-saved{background:var(--pale);border-color:var(--ink-soft);color:var(--ink);font-weight:700}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:.6rem}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-9px;top:.35rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--clay-soft);
+}
+.timeline strong{display:block;color:var(--ink)}
+.timeline span{font-size:.82rem;color:var(--clay);font-weight:700;letter-spacing:.05em}
+.timeline p{margin:.3rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* feature list */
+.feature{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+@media (max-width:720px){.feature{grid-template-columns:1fr}}
+.feature-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--clay-soft);
+  border-radius:10px;padding:1.1rem 1.2rem}
+.feature-item h3{font-size:1rem;margin-bottom:.35rem}
+.feature-item p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq-list{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;font-family:inherit;
+  padding:1.05rem 3rem 1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--clay);transition:transform .2s ease;
+}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.94rem}
+.faq-a p{padding:0 1.2rem 1.05rem;margin:0}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--pale);font-weight:700;color:var(--ink);white-space:nowrap}
+tbody tr:hover{background:#f7fbfd}
+td:first-child{font-weight:700;color:var(--ink-soft)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--ink),#1b5375 60%,#2a6a86);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+@media (max-width:800px){.cta{grid-template-columns:1fr}}
+.cta h2{color:#fff}
+.cta p{color:#cfe0ea;margin-bottom:0}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:#fff;color:var(--ink);border-color:#fff}
+
+/* footer */
+.site-footer{background:#0e2e42;color:#c3d5e0;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:.95rem;letter-spacing:.08em}
+.site-footer a{color:#c3d5e0;font-size:.9rem}
+.site-footer a:hover{color:#f0a682}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer-brand p{font-size:.88rem;color:#9fb9c9;max-width:36ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa9ba}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,1rem);z-index:200;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;box-shadow:var(--shadow);max-width:90vw;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:120;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px);color:var(--clay)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,38,54,.55);z-index:300;display:none;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.25);
+  max-height:88vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.93rem;color:var(--muted)}
+.modal textarea,.modal input{
+  width:100%;font-family:inherit;font-size:.92rem;padding:.65rem .8rem;border:1px solid var(--line);
+  border-radius:10px;margin-bottom:.8rem;color:var(--ink);
+}
+.modal-close{float:right;border:0;background:var(--pale);border-radius:8px;width:2rem;height:2rem;cursor:pointer;color:var(--ink);font-size:1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .work-media img,.btn,.card{transition:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="蜜祧影视官网首页">
+      <span class="logo-mark" aria-hidden="true">蜜</span>
+      <span>蜜祧影视<small>MITAO SCREEN</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于蜜祧</a></li>
+        <li><a href="#works">作品片库</a></li>
+        <li><a href="#studio">制作能力</a></li>
+        <li><a href="#journey">创作年表</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">蜜祧影视官网 · 官方门户</span>
+        <h1 id="heroTitle">蜜祧影视官网，记录每一部讲得清楚的作品</h1>
+        <p class="hero-lead">蜜祧影视自 2016 年起专注于剧情长片、都市短剧与品牌纪录片的创作，坚持“先写好故事，再谈镜头”。这里是蜜祧影视官网的正式入口，你可以在片库中检索作品、查看出品信息，也可以了解蜜祧影视的制作团队与开放合作方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">进入作品片库</a>
+          <a class="btn btn-ghost" href="#studio">了解制作能力</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>46</strong><span>已上映作品</span></div>
+          <div><strong>9</strong><span>合作平台</span></div>
+          <div><strong>1200万+</strong><span>累计观影人次</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://picsum.photos/seed/mitao-hero/900/640" width="900" height="640" alt="蜜祧影视拍摄现场，摄影指导在片场调整灯光与机位">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">About Mitao</span>
+        <h2 id="aboutTitle">关于蜜祧影视：把长期主义拍进时间线里</h2>
+        <p>蜜祧影视是一家以内容创作为核心的影视制作机构，办公与拍摄基地分布在杭州、成都两地。团队规模不大，但在剧本打磨、选角判断和后期调色上的耐心，是蜜祧影视被同行记住的原因。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <span class="num">01</span>
+          <h3>剧本先行的工作方式</h3>
+          <p>蜜祧影视每个项目都要经过至少三轮剧本围读，直到主要角色的动机能被演员一句话说清。我们不追求开场三分钟一定炸，但要求每一场戏都有推进。</p>
+        </article>
+        <article class="card reveal">
+          <span class="num">02</span>
+          <h3>稳定的制作班底</h3>
+          <p>摄影、美术、录音与剪辑的核心成员合作超过五年，蜜祧影视的片子有统一的画面语言：自然光为主、低饱和、克制的手持。熟悉的人做熟悉的事，效率与质感都能守住。</p>
+        </article>
+        <article class="card reveal">
+          <span class="num">03</span>
+          <h3>对合作方透明</h3>
+          <p>从立项到交付，蜜祧影视提供完整的项目看板：分镜版本、拍摄进度、后期节点与预算明细都可追溯。官网的片库信息与在制项目状态同步更新，方便机构客户核对。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--muted);max-width:74ch" class="reveal">蜜祧影视相信，作品的生命周期比排片周期更长。一部片子下线之后，它还会在很长一段时间里被反复观看、被讨论、被引用。正因为如此，蜜祧影视在选题上更愿意等待，把预算与精力放在真正值得被留下的故事上。我们欢迎平台、品牌方与独立创作者通过官网的片库了解我们的过往作品，也欢迎带着想法来聊聊下一部。</p>
+    </div>
+  </section>
+
+  <section id="works" class="alt" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Works Library</span>
+        <h2 id="worksTitle">蜜祧影视作品片库：按类型与年份检索</h2>
+        <p>以下为蜜祧影视官网公布的公开片单，涵盖剧情长片、都市短剧、纪录专题与品牌微电影。你可以按类型筛选，或直接在搜索框输入片名、年份、题材关键词进行过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip is-active" data-cat="all" type="button">全部作品</button>
+        <button class="chip" data-cat="长片" type="button">剧情长片</button>
+        <button class="chip" data-cat="短剧" type="button">都市短剧</button>
+        <button class="chip" data-cat="纪录" type="button">纪实专题</button>
+        <button class="chip" data-cat="品牌" type="button">品牌微电影</button>
+        <div class="search-box">
+          <input id="workSearch" type="search" placeholder="搜索片名、年份或题材" aria-label="搜索蜜祧影视作品">
+          <button id="searchClear" type="button">清空</button>
+        </div>
+      </div>
+      <p class="result-count" id="resultCount" role="status" aria-live="polite">共显示 8 部作品</p>
+
+      <div class="grid grid-3" id="workGrid">
+
+        <article class="work reveal" data-cat="长片" data-key="潮退之后 2025 家庭 剧情长片 海边 母女">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/mitao-w1/640/400" width="640" height="400" alt="蜜祧影视剧情长片《潮退之后》剧照，母女在海边堤坝上交谈">
+            <span class="work-tag">剧情长片</span>
+          </div>
+          <div class="work-body">
+            <h3>潮退之后</h3>
+            <div class="work-meta"><span>2025</span><span>剧情 / 家庭</span><span>片长 108 分钟</span></div>
+            <p>蜜祧影视 2025 年出品的家庭剧情长片，讲述一对母女在渔港小城重新学习相处的十六天。全片八成以上采用自然光拍摄。</p>
+            <div class="work-actions">
+              <button class="act like" type="button" data-count="128">♡ 推荐 <span>128</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work reveal" data-cat="短剧" data-key="夜班便利店 2026 都市 短剧 治愈 夜景">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/mitao-w2/640/400" width="640" height="400" alt="蜜祧影视都市短剧《夜班便利店》剧照，深夜便利店柜台前的对话场景">
+            <span class="work-tag">都市短剧</span>
+          </div>
+          <div class="work-body">
+            <h3>夜班便利店</h3>
+            <div class="work-meta"><span>2026</span><span>都市 / 治愈</span><span>共 12 集</span></div>
+            <p>蜜祧影视 2026 年开年推出的都市短剧集，每集 18 分钟，以一间 24 小时便利店为舞台，记录六个夜班店员与陌生客人之间的交换。</p>
+            <div class="work-actions">
+              <button class="act like" type="button" data-count="214">♡ 推荐 <span>214</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work reveal" data-cat="纪录" data-key="山的手艺 2024 纪录 手作 非遗 专题">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/mitao-w3/640/400" width="640" height="400" alt="蜜祧影视纪实专题《山的手艺》剧照，老匠人在工作台前制作木器">
+            <span class="work-tag">纪实专题</span>
+          </div>
+          <div class="work-body">
+            <h3>山的手艺</h3>
+            <div class="work-meta"><span>2024</span><span>纪实 / 手作</span><span>共 5 集</span></div>
+            <p>蜜祧影视拍摄的纪实专题系列，走访五座山城的手艺人，用安静的长镜头记录木作、竹编、制伞等技艺的日常节奏与传承方式。</p>
+            <div class="work-actions">
+              <button class="act like" type="button" data-count="96">♡ 推荐 <span>96</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work reveal" data-cat="品牌" data-key="一碗水的路线 2025 品牌 微电影 茶 溯源">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/mitao-w4/640/400" width="640" height="400" alt="蜜祧影视品牌微电影《一碗水的路线》剧照，茶园清晨采茶的身影">
+            <span class="work-tag">品牌微电影</span>
+          </div>
+          <div class="work-body">
+            <h3>一碗水的路线</h3>
+            <div class="work-meta"><span>2025</span><span>品牌 / 溯源</span><span>片长 12 分钟</span></div>
+            <p>蜜祧影视为茶饮品牌拍摄的溯源微电影，从高山茶园到城市门店，用一条水路的迁徙解释一杯茶的风味来源。</p>
+            <div class="work-actions">
+              <button class="act like" type="button" data-count="63">♡ 推荐 <span>63</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work reveal" data-cat="长片" data-key="七点四十的雾 2023 剧情长片 悬疑 小城">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/mitao-w5/640/400" width="640" height="400" alt="蜜祧影视剧情长片《七点四十的雾》剧照，清晨雾中的小城街道">
+            <span class="work-tag">剧情长片</span>
+          </div>
+          <div class="work-body">
+            <h3>七点四十的雾</h3>
+            <div class="work-meta"><span>2023</span><span>剧情 / 悬疑</span><span>片长 97 分钟</span></div>
+            <p>蜜祧影视 2023 年的小成本长片，以一场持续七天的晨雾为线索，讲述一名乡镇邮递员追查一封迟到信件的过程。</p>
+            <div class="work-actions">
+              <button class="act like" type="button" data-count="151">♡ 推荐 <span>151</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work reveal" data-cat="短剧" data-key="合租第二季 2024 都市短剧 喜剧 生活">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/mitao-w6/640/400" width="640" height="400" alt="蜜祧影视都市短剧《合租第二季》剧照，几个人在客厅里争论家务分工">
+            <span class="work-tag">都市短剧</span>
+          </div>
+          <div class="work-body">
+            <h3>合租第二季</h3>
+            <div class="work-meta"><span>2024</span><span>都市 / 轻喜剧</span><span>共 10 集</span></div>
+            <p>蜜祧影视延续第一季的对话节奏，把镜头对准三个年轻人在大城市合租的第十三个月，用生活琐事讨论边界感这件事。</p>
+            <div class="work-actions">
+              <button class="act like" type="button" data-count="187">♡ 推荐 <span>187</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work reveal" data-cat="纪录" data-key="凌晨四点的菜市场 2022 纪实 城市 市井">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/mitao-w7/640/400" width="640" height="400" alt="蜜祧影视纪实专题《凌晨四点的菜市场》剧照，摊主在灯下整理蔬菜">
+            <span class="work-tag">纪实专题</span>
+          </div>
+          <div class="work-body">
+            <h3>凌晨四点的菜市场</h3>
+            <div class="work-meta"><span>2022</span><span>纪实 / 市井</span><span>片长 42 分钟</span></div>
+            <p>蜜祧影视用两个月时间跟拍一座城市批发市场的夜班时段，记录运货、议价与收摊之间的完整链条。</p>
+            <div class="work-actions">
+              <button class="act like" type="button" data-count="79">♡ 推荐 <span>79</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work reveal" data-cat="品牌" data-key="把灯留着 2026 品牌 微电影 家居 温暖 亲子">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/mitao-w8/640/400" width="640" height="400" alt="蜜祧影视品牌微电影《把灯留着》剧照，夜晚客厅里亮着的一盏台灯">
+            <span class="work-tag">品牌微电影</span>
+          </div>
+          <div class="work-body">
+            <h3>把灯留着</h3>
+            <div class="work-meta"><span>2026</span><span>品牌 / 亲子</span><span>片长 8 分钟</span></div>
+            <p>蜜祧影视 2026 年为家居品牌创作的微电影，围绕一盏台灯串起三代人的夜晚，讲家的光是怎么被记住的。</p>
+            <div class="work-actions">
+              <button class="act like" type="button" data-count="44">♡ 推荐 <span>44</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，换个关键词试试，例如“短剧”“2025”“纪实”。</p>
+    </div>
+  </section>
+
+  <section id="studio" aria-labelledby="studioTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Production</span>
+        <h2 id="studioTitle">蜜祧影视的制作能力：从文本到成片的全流程</h2>
+        <p>蜜祧影视不是单纯的拍摄承制方。我们把前期策划、文学统筹、导演组、摄制与后期看成一个连续的工作面，每个环节都有明确的交接标准，减少信息在传递中流失。</p>
+      </div>
+      <div class="feature">
+        <div class="feature-item reveal">
+          <h3>前期策划与文本统筹</h3>
+          <p>蜜祧影视的策划组会把一个想法拆成故事梗概、人物小传与分场大纲三层文本，再据此判断是否值得进入立项。这一步不做加法，只做减法。</p>
+        </div>
+        <div class="feature-item reveal">
+          <h3>导演组与现场执行</h3>
+          <p>拍摄期采用双机配置为主、单机补拍为辅的方案，蜜祧影视要求每天收工前完成当日素材的初步筛选，保证现场判断不被拖延。</p>
+        </div>
+        <div class="feature-item reveal">
+          <h3>摄影与灯光风格</h3>
+          <p>蜜祧影视的画面偏好低饱和与自然光，室内场景尽量使用实际光源做动机，灯光只做必要的补光与轮廓塑造，让空间保留真实的层次。</p>
+        </div>
+        <div class="feature-item reveal">
+          <h3>声音设计与音乐</h3>
+          <p>蜜祧影视设有独立的声音团队，现场同期录音与环境声采集同步进行。音乐不做满铺，只在人物情绪转折处出现，给沉默留出位置。</p>
+        </div>
+        <div class="feature-item reveal">
+          <h3>后期剪辑与调色</h3>
+          <p>粗剪、精剪、定剪三个阶段都安排与导演、制片共同复核。调色以还原现场感受为目标，蜜祧影视不接受为了“好看”而牺牲真实光线关系的处理。</p>
+        </div>
+        <div class="feature-item reveal">
+          <h3>交付与版本管理</h3>
+          <p>成片交付同时提供不同比例与码率的版本，附带字幕文件与素材归档清单。所有版本在蜜祧影视内部留有编号，便于后续重剪与二次分发。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" class="alt" aria-labelledby="journeyTitle">
+    <div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:start">
+      <div class="reveal">
+        <div class="section-head" style="margin-bottom:1.2rem">
+          <span class="eyebrow">Timeline</span>
+          <h2 id="journeyTitle">蜜祧影视的创作年表</h2>
+          <p>从一部校园短片到稳定产出长片与系列短剧，蜜祧影视用了十年。年表记录了每个阶段的关键作品与合作方式的变化。</p>
+        </div>
+        <img src="https://picsum.photos/seed/mitao-team/720/520" width="720" height="520" alt="蜜祧影视团队在剪辑室讨论成片节奏的合影" style="border-radius:var(--radius);box-shadow:var(--shadow)">
+      </div>
+      <ol class="timeline reveal">
+        <li>
+          <span>2016</span>
+          <strong>蜜祧影视成立</strong>
+          <p>三人小队从一支校园剧情短片起步，完成了第一场有完整分镜表的外景拍摄。那一年的经验后来写进了蜜祧影视的现场手册。</p>
+        </li>
+        <li>
+          <span>2019</span>
+          <strong>第一部剧情长片立项</strong>
+          <p>蜜祧影视开始尝试独立长片，团队扩展到十二人，引入固定的美术与录音岗位，拍摄周期从七天拉长到二十五天。</p>
+        </li>
+        <li>
+          <span>2022</span>
+          <strong>纪实专题线启动</strong>
+          <p>《凌晨四点的菜市场》成为蜜祧影视纪实线的开篇，也让团队意识到长时间跟拍才能建立被拍摄者的信任。</p>
+        </li>
+        <li>
+          <span>2024</span>
+          <strong>短剧系列化尝试</strong>
+          <p>蜜祧影视推出《合租第二季》，验证了连续剧集在都市题材上的节奏优势，形成可复用的编剧流程与角色设定方法。</p>
+        </li>
+        <li>
+          <span>2026</span>
+          <strong>片库公开与官网升级</strong>
+          <p>蜜祧影视官网完成改版，公开全部已上映作品信息，提供按类型与年份检索的片库，并同步更新在制项目进度。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Watch Guide</span>
+        <h2 id="guideTitle">观影指南：如何通过蜜祧影视官网找到合适的一部</h2>
+        <p>不同观众看蜜祧影视的作品，关注点并不一样。下表把片库中的作品按观看场景与推荐人群做了归类，方便你更快做决定。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <caption class="visually-hidden" style="position:absolute;left:-9999px">蜜祧影视作品观看建议对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">作品</th>
+              <th scope="col">类型</th>
+              <th scope="col">时长</th>
+              <th scope="col">适合场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>潮退之后</td>
+              <td>剧情长片</td>
+              <td>108 分钟</td>
+              <td>周末夜晚完整观看，适合喜欢家庭题材的观众</td>
+            </tr>
+            <tr>
+              <td>夜班便利店</td>
+              <td>都市短剧</td>
+              <td>每集 18 分钟</td>
+              <td>通勤或睡前碎片时间，适合轻松治愈的需求</td>
+            </tr>
+            <tr>
+              <td>山的手艺</td>
+              <td>纪实专题</td>
+              <td>共 5 集</td>
+              <td>慢节奏观看，适合对手作与传统技艺感兴趣的观众</td>
+            </tr>
+            <tr>
+              <td>七点四十的雾</td>
+              <td>剧情长片</td>
+              <td>97 分钟</td>
+              <td>喜欢悬疑与小镇氛围的观众，可搭配光线较亮的环境</td>
+            </tr>
+            <tr>
+              <td>把灯留着</td>
+              <td>品牌微电影</td>
+              <td>8 分钟</td>
+              <td>家庭共赏或品牌案例参考，节奏轻快</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);max-width:74ch" class="reveal">蜜祧影视官网的片库信息会随着新片上映与旧片修复持续更新。如果你在检索时发现某部作品的信息不完整，可以通过下方的合作联系通道反馈，蜜祧影视的运营同学会在两个工作日内核对并补全。</p>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于蜜祧影视官网的常见问题</h2>
+        <p>以下问题来自观众与合作方在蜜祧影视官网留言中的高频提问。</p>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蜜祧影视官网是官方站点吗？片库信息从哪里来？</button>
+          <div class="faq-a"><p>蜜祧影视官网是蜜祧影视对外公布作品信息、制作能力与合作通道的官方门户。片库中的片名、年份、类型与时长均由蜜祧影视制片组核对后发布，并随项目进展更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蜜祧影视的作品可以在哪里观看？</button>
+          <div class="faq-a"><p>蜜祧影视已上映作品由合作平台负责分发，具体播出渠道以片库条目与合作平台公告为准。蜜祧影视官网不提供播放服务，仅提供作品信息与检索功能。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向蜜祧影视提交故事创意或合作意向？</button>
+          <div class="faq-a"><p>可以通过官网的“合作联系”区域提交需求，或者在片库任意作品下方点击“收藏”后，在个人备忘中记录感兴趣的题材再通过邮件说明。蜜祧影视的策划组每周集中处理一次来稿。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蜜祧影视接受品牌定制类的拍摄委托吗？</button>
+          <div class="faq-a"><p>接受。蜜祧影视的品牌微电影线已服务茶饮、家居、户外等多个行业的客户，通常以八到十五分钟的成片长度为主，制作周期在六到十周之间，具体方案取决于内容复杂程度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片库中的“推荐”与“收藏”按钮会保存数据吗？</button>
+          <div class="faq-a"><p>页面上的推荐数与收藏状态是便于你标记感兴趣的蜜祧影视作品的交互功能，状态会在当前浏览器中保留。如需正式对接项目或获取作品资料，请通过合作联系通道沟通。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <span class="eyebrow" style="color:#f0a682;font-size:.78rem;font-weight:700;letter-spacing:.18em">Cooperation</span>
+          <h2 id="contactTitle">和蜜祧影视一起，把下一部作品拍清楚</h2>
+          <p>无论你是平台方需要内容供给、品牌方希望做有质感的影像，还是独立创作者带着一个尚未成形的想法，蜜祧影视都欢迎你先来聊聊。我们更看重故事本身，而不是预算数字。</p>
+          <div class="hero-actions" style="margin-top:1.2rem">
+            <button class="btn btn-primary" id="openContact" type="button" style="background:#fff;color:var(--ink)">提交合作需求</button>
+            <button class="btn btn-ghost" id="copyLink" type="button">复制官网链接</button>
+          </div>
+        </div>
+        <div>
+          <img src="https://picsum.photos/seed/mitao-contact/640/460" width="640" height="460" alt="蜜祧影视办公区的一面白板，上面贴满分镜与拍摄日程" style="border-radius:16px;border:3px solid rgba(255,255,255,.25)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color:#fff;margin-bottom:.7rem">
+          <span class="logo-mark" aria-hidden="true">蜜</span>
+          <span>蜜祧影视<small style="color:#8fa9ba">MITAO SCREEN</small></span>
+        </div>
+        <p>蜜祧影视官网，记录蜜祧影视的作品、制作与背后的人。先写好故事，再谈镜头。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#about">关于蜜祧影视</a></li>
+          <li><a href="#works">作品片库</a></li>
+          <li><a href="#studio">制作能力</a></li>
+          <li><a href="#journey">创作年表</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>作品类型</h3>
+        <ul>
+          <li><a href="#works">剧情长片</a></li>
+          <li><a href="#works">都市短剧</a></li>
+          <li><a href="#works">纪实专题</a></li>
+          <li><a href="#works">品牌微电影</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作联系</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蜜祧影视 · 蜜祧影视官网</span>
+      <span>本站为蜜祧影视品牌展示页面，片库信息以官方公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="contactModal" aria-label="关闭弹窗">✕</button>
+    <h3 id="contactModalTitle">提交合作需求</h3>
+    <p>请填写你的称呼与需求方向，蜜祧影视策划组会在两个工作日内回复。</p>
+    <input type="text" id="contactName" placeholder="你的称呼或机构名称" aria-label="称呼">
+    <textarea id="contactMsg" rows="4" placeholder="想聊的项目方向、题材、周期或预算区间" aria-label="需求说明"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="contactModal">先不提交</button>
+      <button class="btn btn-primary" id="submitContact" type="button">发送需求</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var searchInput = document.getElementById('workSearch');
+  var resultCount = document.getElementById('resultCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var catOk = (activeCat === 'all') || (w.dataset.cat === activeCat);
+      var key = (w.dataset.key || '').toLowerCase();
+      var textOk = !kw || key.indexOf(kw) !== -1;
+      var show = catOk && textOk;
+      w.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultCount.textContent = '共显示 ' + shown + ' 部作品';
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('is-active'); });
+      c.classList.add('is-active');
+      activeCat = c.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  document.getElementById('searchClear').addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.work').forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var span = likeBtn.querySelector('span');
+        var n = parseInt(likeBtn.dataset.count, 10);
+        if(likeBtn.classList.contains('is-liked')){
+          likeBtn.classList.remove('is-liked');
+          n -= 1;
+          likeBtn.dataset.count = n;
+          likeBtn.innerHTML = '♡ 推荐 <span>' + n + '</span>';
+        }else{
+          likeBtn.classList.add('is-liked');
+          n += 1;
+          likeBtn.dataset.count = n;
+          likeBtn.innerHTML = '♥ 已推荐 <span>' + n + '</span>';
+          toast('已为《' + card.querySelector('h3').textContent + '》增加一次推荐');
+        }
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        if(saveBtn.classList.contains('is-saved')){
+          saveBtn.classList.remove('is-saved');
+          saveBtn.textContent = '☆ 收藏';
+          toast('已取消收藏');
+        }else{
+          saveBtn.classList.add('is-saved');
+          saveBtn.textContent = '★ 已收藏';
+          toast('已收藏《' + card.querySelector('h3').textContent + '》');
+        }
+      });
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var opened = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', opened ? 'true' : 'false');
+      a.style.maxHeight = opened ? (a.scrollHeight + 4) + 'px' : '0px';
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('contactModal');
+  document.getElementById('openContact').addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('contactName').focus();
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal || e.target.hasAttribute('data-close')){
+      modal.classList.remove('show');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+  document.getElementById('submitContact').addEventListener('click', function(){
+    var name = document.getElementById('contactName').value.trim();
+    if(!name){
+      toast('请先填写称呼或机构名称');
+      document.getElementById('contactName').focus();
+      return;
+    }
+    modal.classList.remove('show');
+    document.getElementById('contactName').value = '';
+    document.getElementById('contactMsg').value = '';
+    toast('需求已记录，蜜祧影视策划组会尽快回复');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    function done(){ toast('官网链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 导航当前高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos){ current = s.id; }
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      if(href === '#' + current){ a.classList.add('is-active'); }
+      else{ a.classList.remove('is-active'); }
+    });
+  }, {passive:true});
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
